@@ -78,6 +78,13 @@ describe("UsageMeter", () => {
     expect(screen.getByText("3 of 5 left today")).toBeVisible();
   });
 
+  it("resets native meter styling so products need no overrides", () => {
+    render(<UsageMeter label="Daily sessions" used={2} cap={5} />);
+    const cls = screen.getByRole("meter").className;
+    expect(cls).toContain("appearance-none");
+    expect(cls).toContain("[&::-webkit-meter-bar]:[background-image:none]");
+  });
+
   it.each([
     { used: -3, cap: 5, remaining: 5, maximum: 5, text: "5 of 5 left" },
     { used: 0.2, cap: 0.5, remaining: 0.3, maximum: 0.5, text: "0.3 of 0.5 left" },

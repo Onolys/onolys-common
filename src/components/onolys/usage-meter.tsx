@@ -32,7 +32,7 @@ export function UsageMeter({
         // A native meter requires max > min, even when there is no allowance.
         max={limit > 0 ? limit : 1}
         value={remaining}
-        className="block h-3 w-full accent-primary [&::-webkit-meter-bar]:rounded-full [&::-webkit-meter-bar]:border-0 [&::-webkit-meter-bar]:bg-muted [&::-webkit-meter-optimum-value]:bg-primary [&::-moz-meter-bar]:bg-primary"
+        className="block h-3 w-full appearance-none accent-primary [&::-webkit-meter-bar]:[background-image:none] [&::-webkit-meter-optimum-value]:[background-image:none] [&::-webkit-meter-bar]:rounded-full [&::-webkit-meter-bar]:border-0 [&::-webkit-meter-bar]:bg-muted [&::-webkit-meter-optimum-value]:bg-primary [&::-moz-meter-bar]:bg-primary"
       />
     </div>
   );

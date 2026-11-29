@@ -99,6 +99,7 @@ export { SlowStartNotice, useSlowPending } from "./components/onolys/slow-start"
 export { ErrorRecovery } from "./components/onolys/error-recovery";
 export { AccountMenu, type AccountMenuLink } from "./components/onolys/account-menu";
 export { ThemeToggle } from "./components/onolys/theme-toggle";
+export { ConfirmDialog } from "./components/onolys/confirm-dialog";
 export { applyTheme, nextTheme, readTheme, saveTheme, type Theme as ThemePreference } from "./lib/theme";
 export { formatDate, formatElapsed, formatResetTime } from "./lib/format";
 export {

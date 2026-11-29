@@ -5,6 +5,16 @@ Versions follow Semantic Versioning; before 1.0, minor releases may break APIs.
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-11-29
+
+### Added
+
+- `ConfirmDialog`: generic confirm dialog over `AlertDialog` (focus starts on cancel; Escape and cancel are blocked while `busy`).
+
+### Fixed
+
+- `UsageMeter` resets the native meter's `appearance` and bar background images, so products need no style overrides.
+
 ## [0.4.1] - 2026-11-28
 
 ### Fixed

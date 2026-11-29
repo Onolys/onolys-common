@@ -1,6 +1,6 @@
 {
   "name": "@onolys/common",
-  "version": "0.4.2",
+  "version": "0.5.0",
   "description": "Shared design tokens, styles, and React components for Onolys.",
   "type": "module",
   "license": "MIT",

@@ -2,19 +2,10 @@
 import * as React from "react";
 import { cn } from "../../lib/cn";
 
-function Table({ className, ...props }: React.ComponentProps<"table">) {
-  return (
-    <div
-      data-slot="table-container"
-      className="relative w-full overflow-x-auto"
-    >
-      <table
-        data-slot="table"
-        className={cn("w-full caption-bottom text-sm", className)}
-        {...props}
-      />
-    </div>
-  );
+/** Disable the wrapper when a responsive table manages its own layout. */
+function Table({ className, scrollable = true, ...props }: React.ComponentProps<"table"> & { scrollable?: boolean }) {
+  const table = <table data-slot="table" className={cn("w-full caption-bottom text-sm", className)} {...props} />;
+  return scrollable ? <div data-slot="table-container" className="relative w-full overflow-x-auto">{table}</div> : table;
 }
 
 function TableHeader({ className, ...props }: React.ComponentProps<"thead">) {

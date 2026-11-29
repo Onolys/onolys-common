@@ -5,6 +5,15 @@ Versions follow Semantic Versioning; before 1.0, minor releases may break APIs.
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-11-29
+
+### Added
+
+- `ToggleChipGroup`: labelled multi-select chips with pressed state, disabled items and custom children.
+- `Disclosure`: collapsible content controlled by an accessible button.
+- `DataTable` and `useTableState`: searchable, sortable responsive tables using common `Table` and numeric `Badge` values; low-priority columns hide at 1000px and rows become labelled cards at 760px.
+- `Table` accepts `scrollable={false}` to omit its scroll wrapper; `DataTable` always uses this mode.
+
 ## [0.4.2] - 2026-11-29
 
 ### Added
